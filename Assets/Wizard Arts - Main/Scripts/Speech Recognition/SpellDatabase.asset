@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0e73532adb2c52042bd990ab43205390, type: 3}
+  m_Name: SpellDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::SpellDatabase
+  spells:
+  - Keyword: STUPIFY
+    Threshold: 1e-10
+    DictionaryEntries:
+    - Word: STUPIFY
+      Phonemes: S T UW P AH F AY
+    - Word: STUPIFY
+      Phonemes: S T Y UW P AH F AY
+  - Keyword: WINGARDIUM LEVIOSA
+    Threshold: 1e-50
+    DictionaryEntries:
+    - Word: WINGARDIUM
+      Phonemes: W IH N G AA R D IY AH M
+    - Word: WINGARDIUM
+      Phonemes: W IH NG G AA R D IY AH M
+    - Word: WINGARDIUM
+      Phonemes: W IH N G AA D IY AH M
+    - Word: LEVIOSA
+      Phonemes: L EH V IY OW S AH
+    - Word: LEVIOSA
+      Phonemes: L IY V IY OW S AH
+    - Word: LEVIOSA
+      Phonemes: L EH V IY OW Z AH
+  - Keyword: FLIPENDO
+    Threshold: 1e-20
+    DictionaryEntries:
+    - Word: FLIPENDO
+      Phonemes: F L IH P EH N D OW
+    - Word: FLIPENDO
+      Phonemes: F L IY P EH N D OW
+  - Keyword: BOMBARDA
+    Threshold: 1e-30
+    DictionaryEntries:
+    - Word: BOMBARDA
+      Phonemes: B AA M B AA R D AH
+    - Word: BOMBARDA
+      Phonemes: B AO M B AA R D AH
+  - Keyword: ALOHOMORA
+    Threshold: 1e-50
+    DictionaryEntries:
+    - Word: ALOHOMORA
+      Phonemes: AH L OW HH OW M AO R AH
+    - Word: ALOHOMORA
+      Phonemes: AE L OW HH OW M AO R AH
+    - Word: ALOHOMORA
+      Phonemes: AH L OW M AO R AH
+  - Keyword: DIAGON ALLEY
+    Threshold: 1e-50
+    DictionaryEntries:
+    - Word: DIAGON
+      Phonemes: D AY AE G AA N
+    - Word: DIAGON
+      Phonemes: D AY AE G AH N
+    - Word: ALLEY
+      Phonemes: AE L IY
+    - Word: ALLEY
+      Phonemes: AE L EY
+  - Keyword: DEBUG
+    Threshold: 1e-5
+    DictionaryEntries:
+    - Word: DEBUG
+      Phonemes: D IY B AH G
+    - Word: DEBUG
+      Phonemes: D IH B AH G
+  - Keyword: LUMOS
+    Threshold: 1e-5
+    DictionaryEntries:
+    - Word: LUMOS
+      Phonemes: L UW M OW S
+    - Word: LUMOS
+      Phonemes: L UW M AA S

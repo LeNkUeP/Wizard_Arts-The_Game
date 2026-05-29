@@ -1,0 +1,10 @@
+# ninja log v5
+67	2474	7969282973751035	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	d35b3daa1ce69a4c
+29	2504	7969282974014301	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	70397059b356ab33
+42	2569	7969282974675223	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	513e12851926d863
+80	2621	7969282975228576	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	c9a8bcf36fd2573a
+1	2718	7969282976231875	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	1dc2492d12ec3792
+93	2865	7969282977697395	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	5c3183c867e6276a
+54	2988	7969282978934038	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	775b08b5692f239b
+13	3167	7969282980703244	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	f925bb3f42aaa16d
+3168	3297	7969282982073920	C:/Users/lenna/Desktop/Game Dev/Wizard Arts - The Game/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/245s6n6v/obj/arm64-v8a/libgame.so	15f3e6e0db3c1534
