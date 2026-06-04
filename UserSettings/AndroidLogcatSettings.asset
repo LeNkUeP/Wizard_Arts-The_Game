@@ -54,6 +54,12 @@
             "deviceId": "2G0YC5ZH0F03KK",
             "name": "com.oculus.systemux:SystemUX",
             "processId": 26805,
+            "exited": true
+        },
+        {
+            "deviceId": "2G0YC5ZH0F03KK",
+            "name": "com.unity.vrtemplate",
+            "processId": 25616,
             "exited": false
         }
     ],

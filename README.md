@@ -16,19 +16,21 @@ This is a VR Harry Potter themed spell casting game with voice recognition. You 
 
 ## Prototype map
 
+![](/StartPage/prototype.gif)
+
 ![](/StartPage/prototype.png)
 
 ## Holstered wand
 
-![](/StartPage/wand.gif)
+![](/StartPage/holster.gif)
 
 ## Voice activated spells
 
-![](/StartPage/cannons.gif)
+![](/StartPage/voiceActivated.gif)
 
 ## IK player model
 
-![](/StartPage/player.gif)
+![](/StartPage/character.gif)
 
 ## Shop system
 
