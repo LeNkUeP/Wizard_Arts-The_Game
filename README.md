@@ -2,6 +2,8 @@
 
 This is a VR Harry Potter themed spell casting game with voice recognition. You can cast spells by using your voice. There are enemies which also cast spells on you. This will be my first released game. 
 
+The game was developed during an university module called "Game Design". A presentation of an early state of the game was uploaded to YouTube and can be found here: https://youtu.be/TygIprZ8itI.
+
 ![](/StartPage/main.png)
 
 # Features
