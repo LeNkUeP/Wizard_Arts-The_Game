@@ -44,3 +44,9 @@ This is a VR Harry Potter themed spell casting game with voice recognition. You 
 ## Enemy wave gamemode 
 
 ![](/StartPage/wavemode.gif)
+
+# License
+
+This project is proprietary and confidential.
+All rights reserved.
+No use, copying, modification, or distribution is permitted without explicit written permission.
