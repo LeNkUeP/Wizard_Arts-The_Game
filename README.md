@@ -38,8 +38,8 @@ This is a VR Harry Potter themed spell casting game with voice recognition. You 
 
 ## Enemies
 
-![](/StartPage/enemy1.gif)
-![](/StartPage/enemy2.gif)
+![](/StartPage/groundenemy.gif)
+![](/StartPage/spellenemy.gif)
 
 ## Enemy wave gamemode 
 
