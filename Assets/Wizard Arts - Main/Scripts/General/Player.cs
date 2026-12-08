@@ -7,6 +7,7 @@ using UnityEngine.XR.Interaction.Toolkit;
 public class Player : MonoBehaviour
 {
     public static int health = 6;
+    public bool invincible = false;
     public HealthVignette healthVignette;
     public GameObject mainPlayer;
     public GameObject locomotion;
@@ -24,7 +25,7 @@ public class Player : MonoBehaviour
 
     public void DecreaseHealth(int amount)
     {
-        if (respawnActive)
+        if (respawnActive || invincible)
         {
             return;
         }

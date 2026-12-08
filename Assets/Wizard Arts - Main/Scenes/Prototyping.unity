@@ -5407,6 +5407,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e5da2be138a2e5f48a289e813a333eb9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  invincible: 1
   healthVignette: {fileID: 1207293089}
   mainPlayer: {fileID: 857175944}
   locomotion: {fileID: 846991395}
@@ -8257,12 +8258,16 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9083017357340547885, guid: c0abfd7d1f27bd4469370d175901cd5e, type: 3}
       propertyPath: speed
-      value: 5
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 9083017357340547885, guid: c0abfd7d1f27bd4469370d175901cd5e, type: 3}
       propertyPath: damage
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 9083017357340547885, guid: c0abfd7d1f27bd4469370d175901cd5e, type: 3}
+      propertyPath: visual
+      value: 
+      objectReference: {fileID: 2322230844845115389, guid: b3cad851ac84b644aa61150ee9960f3c, type: 3}
     - target: {fileID: 9083017357340547885, guid: c0abfd7d1f27bd4469370d175901cd5e, type: 3}
       propertyPath: layerMask.m_Bits
       value: 18432
@@ -13591,6 +13596,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -0
       objectReference: {fileID: 0}
+    - target: {fileID: 2990791136600993279, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
+      propertyPath: m_Resource
+      value: 
+      objectReference: {fileID: 8300000, guid: 7c48be5ae1fff584a8dcad58bf02d59e, type: 3}
     - target: {fileID: 4360182247115644561, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
       propertyPath: m_Radius
       value: 0.74793535
@@ -13618,6 +13627,14 @@ PrefabInstance:
     - target: {fileID: 4467665365538422199, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
       propertyPath: minimumSwingSpeed
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4467665365538422199, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
+      propertyPath: useDirectionalAssist
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4467665365538422199, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
+      propertyPath: minimumAverageSwingStrength
+      value: 0.1
       objectReference: {fileID: 0}
     - target: {fileID: 6271561002093134655, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -13695,6 +13712,10 @@ PrefabInstance:
       propertyPath: speed
       value: 50
       objectReference: {fileID: 0}
+    - target: {fileID: 7408719294098508168, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
+      propertyPath: visual
+      value: 
+      objectReference: {fileID: 2322230844845115389, guid: b3cad851ac84b644aa61150ee9960f3c, type: 3}
     - target: {fileID: 7408719294098508168, guid: f0d46eb54e6b27b43a9caac3a151815e, type: 3}
       propertyPath: directRotationAtCast
       value: 0

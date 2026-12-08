@@ -106,12 +106,14 @@ public class Parry : MonoBehaviour
         {
             case ParryMode.SwingDirection:
                 missile.Deflect(swingDirection, parrySpeedMultiplier, projectileIgnoreParryTime);
+                Debug.Log("DEFLECTED -> Swing direction");
                 break;
 
             case ParryMode.ReturnToCaster:
                 if (missile.OriginalCaster == null)
                     return false;
 
+                Debug.Log("DEFLECTED -> Return to caster");
                 missile.ReturnToCaster(parrySpeedMultiplier, projectileIgnoreParryTime);
                 break;
         }

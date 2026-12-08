@@ -39,21 +39,21 @@ public abstract class MissileSpell : TargetSpell
 
         if (debugMode)
         {
-            drawDebugSpellVisual(spell);
+            DrawDebugSpellVisual(spell);
         }
 
         this.sound.Play();
 
+        Coroutine coroutine;
         if (target == null)
         {
-            Coroutine coroutine = StartCoroutine(MoveSpell(spell, parryableMissile));
-            DestroySpell(spell, coroutine, spellLifetime);
+            coroutine = StartCoroutine(MoveSpell(spell, parryableMissile));
         }
         else
         {
-            Coroutine coroutine = StartCoroutine(FollowTarget(spell, target, parryableMissile));
-            DestroySpell(spell, coroutine, spellLifetime);
+            coroutine = StartCoroutine(FollowTarget(spell, target, parryableMissile));
         }
+        DestroySpell(spell, coroutine, spellLifetime);
     }
 
     IEnumerator FollowTarget(GameObject spell, GameObject target, ParryableMissile parryableMissile)
@@ -271,7 +271,7 @@ public abstract class MissileSpell : TargetSpell
 
     protected abstract void OnCollision(GameObject hit);
 
-    public void drawDebugSpellVisual(GameObject spell)
+    public void DrawDebugSpellVisual(GameObject spell)
     {
         GameObject spellSphere = Instantiate(this.debugSpell, spell.transform.position, spell.transform.rotation);
         spellSphere.transform.parent = spell.transform;
